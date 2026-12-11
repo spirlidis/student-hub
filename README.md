@@ -22,3 +22,4 @@ npm run dev
 ```
 
 Author: Theodoros Spirlidis
+Lab 6 completed on 11 December 2026.
