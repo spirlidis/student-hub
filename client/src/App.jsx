@@ -31,7 +31,7 @@ function App() {
 
   return (
     <Layout>
-      <Header title="Student Hub" subtitle={`${students.length} students`} />
+      <Header title="Student Hub" subtitle="My own Student Hub" />
       <StatsBar total={students.length} enrolled={enrolledCount} />
       <AddStudentForm onAdd={handleAdd} />
       <StudentList students={students} onDelete={handleDelete} />
