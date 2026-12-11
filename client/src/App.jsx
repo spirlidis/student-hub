@@ -4,6 +4,7 @@ import Header from "./components/Header";
 import StatsBar from "./components/StatsBar";
 import AddStudentForm from "./components/AddStudentForm";
 import StudentList from "./components/StudentList";
+import Footer from "./components/Footer";
 import "./App.css";
 
 const initialStudents = [
@@ -34,6 +35,7 @@ function App() {
       <StatsBar total={students.length} enrolled={enrolledCount} />
       <AddStudentForm onAdd={handleAdd} />
       <StudentList students={students} onDelete={handleDelete} />
+      <Footer />
     </Layout>
   );
 }
